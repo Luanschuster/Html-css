@@ -1,0 +1,22 @@
+@charset "UTF-8";
+body{
+    font-family: Arial, Helvetica, sans-serif;
+        /*medidas absolutas
+    cm,mm,in,(px),pt,pc
+
+    Medidas relativas
+    (em),ex,rem,vw,vh,%
+    16px geralmente = 1em 
+    */
+    font-size:1em ;
+}
+h1{
+    /* shorthand font
+    -font-style -> font-weigth -> font-size -> font-family
+    
+    font-family: 'work sans',sans-serif;
+    
+
+    */
+   
+}
